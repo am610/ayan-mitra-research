@@ -35,7 +35,21 @@ type AcademicHomeProps = {
   featuredPublications: Publication[];
 };
 
+const featuredProject = {
+  title: "The Impossible Dance: Proving Saari’s four-body conjecture after 56 years",
+  category: "AI-assisted mathematics",
+  text: "A proposed proof of Saari’s conjecture for four planar Newtonian bodies across all positive masses, developed at UIUC/NCSA with AI agents. The argument is backed by 144 symbolic and ball-arithmetic verifiers and 8,656 lines of Lean 4 with SymLean in-kernel certificates.",
+  href: "https://saariproject.web.illinois.edu/",
+  image: "/saari-preview.jpg",
+  imageAlt: "Four planar stellar trajectories through time alongside the NCSA / UIUC Saari four-body proof summary.",
+};
+
 const recentNews = [
+  {
+    date: "Dec 2026",
+    title: "Released a proposed proof of Saari’s four-body conjecture, with Lean 4 verification",
+    href: "https://saariproject.web.illinois.edu/",
+  },
   {
     date: "Nov 2026",
     title: "Awarded $50,000 in Claude credits through Anthropic's AI for Science program",
@@ -202,6 +216,16 @@ export default function AcademicHome({
               <h2>Software and Projects</h2>
               <a href="https://github.com/am610?tab=repositories">All public repositories</a>
             </div>
+            <article className="academicFeaturedProject">
+              <a className="academicFeaturedImage" href={featuredProject.href} aria-label={featuredProject.title}>
+                <img src={featuredProject.image} alt={featuredProject.imageAlt} width={1200} height={630} loading="lazy" />
+              </a>
+              <div>
+                <p className="academicMeta">{featuredProject.category}</p>
+                <h3><a href={featuredProject.href}>{featuredProject.title}</a></h3>
+                <p>{featuredProject.text}</p>
+              </div>
+            </article>
             <div className="academicProjectList">
               {flagshipProjects.map((project) => (
                 <article key={project.title}>

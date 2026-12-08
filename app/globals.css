@@ -1638,6 +1638,39 @@ footer {
   text-transform: uppercase;
 }
 
+.academicFeaturedProject {
+  display: grid;
+  grid-template-columns: minmax(0, 46%) minmax(0, 1fr);
+  gap: 22px;
+  align-items: center;
+  padding: 0 0 22px;
+  border-bottom: 1px solid #dce2e7;
+}
+
+.academicFeaturedImage {
+  display: block;
+  overflow: hidden;
+  border: 1px solid #dce2e7;
+}
+
+.academicFeaturedImage img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.academicFeaturedProject h3 {
+  margin: 3px 0 8px;
+  font-size: 17px;
+  font-weight: 800;
+  line-height: 1.35;
+}
+
+.academicFeaturedProject p {
+  margin: 0;
+  font-size: 13.5px;
+}
+
 .academicProjectList {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -2259,7 +2292,8 @@ footer {
   }
 
   .academicProjectList,
-  .academicMoreProjects {
+  .academicMoreProjects,
+  .academicFeaturedProject {
     grid-template-columns: 1fr;
   }
 
