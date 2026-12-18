@@ -1671,6 +1671,83 @@ footer {
   font-size: 13.5px;
 }
 
+.academicImpact {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin: 12px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.academicImpact a {
+  display: inline-block;
+  padding: 4px 9px;
+  border: 1px solid #ccd6df;
+  background: #f7f9fb;
+  color: #13294b !important;
+  font-size: 11.5px;
+  font-weight: 700;
+  line-height: 1.35;
+  text-decoration: none;
+}
+
+.academicImpact a:hover,
+.academicImpact a:focus-visible {
+  border-color: #ff5f05;
+  color: #ff5f05 !important;
+}
+
+.academicMediaFeature {
+  display: grid;
+  grid-template-columns: minmax(0, 52%) minmax(0, 1fr);
+  gap: 22px;
+  align-items: center;
+  padding: 0 0 20px;
+}
+
+.academicMediaPoster {
+  position: relative;
+  display: block;
+  overflow: hidden;
+  border: 1px solid #dce2e7;
+}
+
+.academicMediaPoster img {
+  display: block;
+  width: 100%;
+  height: auto;
+  transition: transform 0.25s ease;
+}
+
+.academicMediaPoster:hover img,
+.academicMediaPoster:focus-visible img {
+  transform: scale(1.03);
+}
+
+.academicPlayBadge {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  padding: 6px 12px;
+  background: rgba(19, 41, 75, 0.92);
+  color: #ffffff;
+  font-size: 12px;
+  font-weight: 800;
+}
+
+.academicMediaFeature h3 {
+  margin: 3px 0 8px;
+  font-size: 17px;
+  font-weight: 800;
+  line-height: 1.35;
+}
+
+.academicMediaFeature p {
+  margin: 0;
+  font-size: 13.5px;
+}
+
 .academicProjectList {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -2293,7 +2370,8 @@ footer {
 
   .academicProjectList,
   .academicMoreProjects,
-  .academicFeaturedProject {
+  .academicFeaturedProject,
+  .academicMediaFeature {
     grid-template-columns: 1fr;
   }
 

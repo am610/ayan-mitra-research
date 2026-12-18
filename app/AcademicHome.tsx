@@ -44,6 +44,49 @@ const featuredProject = {
   imageAlt: "Four planar stellar trajectories through time alongside the NCSA / UIUC Saari four-body proof summary.",
 };
 
+const saariImpact = [
+  {
+    label: "56-year-old conjecture, first posed in 1970",
+    href: "https://saariproject.web.illinois.edu/",
+  },
+  {
+    label: "Among 55 frontier physics problems on the OpenRSI benchmark",
+    href: "https://huggingface.co/datasets/OpenPhysics-Bench/frontier-saari-4body",
+  },
+  {
+    label: "Formally verified in Lean 4",
+    href: "https://saariproject.web.illinois.edu/",
+  },
+  {
+    label: "Paper on arXiv, under review",
+    href: "https://arxiv.org/abs/2612.01111",
+  },
+];
+
+const mediaFeature = {
+  outlet: "WCIA 3 News (CBS)",
+  title: "UIUC team cracks 56-year-old mystery",
+  text: "Local TV coverage of the Saari four-body conjecture work at the University of Illinois.",
+  href: "https://www.wcia.com/news/champaign-county/u-of-i-researchers-solve-56-year-old-equation-with-help-of-ai/",
+  image: "/wcia-poster.jpg",
+  imageAlt: "WCIA 3 News segment: Ayan Mitra and Phuong Cao presenting the four-body proof, headline reading UIUC team cracks 56-year-old mystery.",
+};
+
+const mediaCoverage = [
+  {
+    outlet: "The Daily Illini",
+    date: "Dec 2026",
+    title: "UI researchers prove 56-year-old math conjecture with AI",
+    href: "https://dailyillini.com/news-stories/science-technology/2026/12/11/ui-researchers-prove-56-year-old-math-conjecture-with-ai/",
+  },
+  {
+    outlet: "Ojeo (Spanish)",
+    date: "Dec 2026",
+    title: "Mitra y Cao proponen prueba de la conjetura de Saari para cuatro cuerpos",
+    href: "https://ojeo.com/noticia/mitra-y-cao-proponen-prueba-de-la-conjetura-de-saari-para-cuatro-cuerpos/",
+  },
+];
+
 const recentNews = [
   {
     date: "Dec 2026",
@@ -113,6 +156,7 @@ export default function AcademicHome({
             <a href="#home">Home</a>
             <a href="#research">Research</a>
             <a href="#updates">News</a>
+            <a href="#media">Media</a>
             <a href="#projects">Projects</a>
             <a href="#publications">Publications</a>
             <a href="#photos">Photos</a>
@@ -193,6 +237,34 @@ export default function AcademicHome({
             </div>
           </section>
 
+          <section className="academicSection" id="media">
+            <div className="academicSectionTitle">
+              <h2>In the Media</h2>
+              <a href="https://saariproject.web.illinois.edu/">Saari project website</a>
+            </div>
+            <article className="academicMediaFeature">
+              <a className="academicMediaPoster" href={mediaFeature.href} aria-label={`Watch: ${mediaFeature.title} (${mediaFeature.outlet})`}>
+                <img src={mediaFeature.image} alt={mediaFeature.imageAlt} width={1200} height={672} loading="lazy" />
+                <span className="academicPlayBadge" aria-hidden="true">▶ Watch the segment</span>
+              </a>
+              <div>
+                <p className="academicMeta">{mediaFeature.outlet}</p>
+                <h3><a href={mediaFeature.href}>{mediaFeature.title}</a></h3>
+                <p>{mediaFeature.text}</p>
+              </div>
+            </article>
+            <div className="academicNewsList academicMediaList">
+              {mediaCoverage.map((item) => (
+                <article key={item.href}>
+                  <time>{item.date}</time>
+                  <a href={item.href}>
+                    <strong>{item.outlet}:</strong> {item.title}
+                  </a>
+                </article>
+              ))}
+            </div>
+          </section>
+
           <section className="academicSection" id="research">
             <div className="academicSectionTitle">
               <h2>Current Research</h2>
@@ -224,6 +296,13 @@ export default function AcademicHome({
                 <p className="academicMeta">{featuredProject.category}</p>
                 <h3><a href={featuredProject.href}>{featuredProject.title}</a></h3>
                 <p>{featuredProject.text}</p>
+                <ul className="academicImpact">
+                  {saariImpact.map((item) => (
+                    <li key={item.label}>
+                      <a href={item.href}>{item.label}</a>
+                    </li>
+                  ))}
+                </ul>
               </div>
             </article>
             <div className="academicProjectList">
