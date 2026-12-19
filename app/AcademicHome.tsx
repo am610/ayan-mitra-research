@@ -44,6 +44,9 @@ const featuredProject = {
   imageAlt: "Four planar stellar trajectories through time alongside the NCSA / UIUC Saari four-body proof summary.",
 };
 
+const yahooVideoUrl = "https://www.yahoo.com/news/videos/u-researchers-solve-56-old-020435731.html";
+const aolArticleUrl = "https://www.aol.com/articles/u-researchers-solve-56-old-020453000.html";
+
 const saariImpact = [
   {
     label: "56-year-old conjecture, first posed in 1970",
@@ -58,6 +61,10 @@ const saariImpact = [
     href: "https://saariproject.web.illinois.edu/",
   },
   {
+    label: "Picked up by Yahoo News and AOL",
+    href: yahooVideoUrl,
+  },
+  {
     label: "Paper on arXiv, under review",
     href: "https://arxiv.org/abs/2612.01111",
   },
@@ -68,6 +75,7 @@ const mediaFeature = {
   title: "UIUC team cracks 56-year-old mystery",
   text: "Local TV coverage of the Saari four-body conjecture work at the University of Illinois.",
   href: "https://www.wcia.com/news/champaign-county/u-of-i-researchers-solve-56-year-old-equation-with-help-of-ai/",
+  watchHref: yahooVideoUrl,
   image: "/wcia-poster.jpg",
   imageAlt: "WCIA 3 News segment: Ayan Mitra and Phuong Cao presenting the four-body proof, headline reading UIUC team cracks 56-year-old mystery.",
 };
@@ -88,6 +96,11 @@ const mediaCoverage = [
 ];
 
 const recentNews = [
+  {
+    date: "Dec 2026",
+    title: "WCIA 3 News segment on the Saari proof picked up by Yahoo News and AOL",
+    href: yahooVideoUrl,
+  },
   {
     date: "Dec 2026",
     title: "Released a proposed proof of Saari’s four-body conjecture, with Lean 4 verification",
@@ -243,14 +256,19 @@ export default function AcademicHome({
               <a href="https://saariproject.web.illinois.edu/">Saari project website</a>
             </div>
             <article className="academicMediaFeature">
-              <a className="academicMediaPoster" href={mediaFeature.href} aria-label={`Watch: ${mediaFeature.title} (${mediaFeature.outlet})`}>
+              <a className="academicMediaPoster" href={mediaFeature.watchHref} aria-label={`Watch on Yahoo News: ${mediaFeature.title}`}>
                 <img src={mediaFeature.image} alt={mediaFeature.imageAlt} width={1200} height={672} loading="lazy" />
-                <span className="academicPlayBadge" aria-hidden="true">▶ Watch the segment</span>
+                <span className="academicPlayBadge" aria-hidden="true">▶ Watch on Yahoo News</span>
               </a>
               <div>
                 <p className="academicMeta">{mediaFeature.outlet}</p>
                 <h3><a href={mediaFeature.href}>{mediaFeature.title}</a></h3>
                 <p>{mediaFeature.text}</p>
+                <div className="academicSyndication">
+                  <span>Also picked up by</span>
+                  <a className="academicSyndicationLink" href={yahooVideoUrl}>Yahoo News <em>video</em></a>
+                  <a className="academicSyndicationLink" href={aolArticleUrl}>AOL <em>article</em></a>
+                </div>
               </div>
             </article>
             <div className="academicNewsList academicMediaList">

@@ -1736,6 +1736,51 @@ footer {
   font-weight: 800;
 }
 
+.academicSyndication {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin-top: 14px;
+}
+
+.academicSyndication span {
+  color: #657384;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 0.07em;
+  text-transform: uppercase;
+}
+
+.academicSyndicationLink {
+  display: inline-block;
+  padding: 7px 14px;
+  background: #13294b;
+  color: #ffffff !important;
+  font-size: 13px;
+  font-weight: 800;
+  text-decoration: none;
+}
+
+.academicSyndicationLink em {
+  color: #ffb27d;
+  font-size: 11px;
+  font-style: normal;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.academicSyndicationLink:hover,
+.academicSyndicationLink:focus-visible {
+  background: #ff5f05;
+}
+
+.academicSyndicationLink:hover em,
+.academicSyndicationLink:focus-visible em {
+  color: #ffffff;
+}
+
 .academicMediaFeature h3 {
   margin: 3px 0 8px;
   font-size: 17px;
