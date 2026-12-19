@@ -1736,9 +1736,35 @@ footer {
   font-weight: 800;
 }
 
-.academicMediaFeature .academicMediaLinks {
-  margin-top: 10px;
-  font-weight: 700;
+.academicMediaLogos {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 12px;
+  margin-top: 16px;
+}
+
+.academicMediaLogos a {
+  display: block;
+  opacity: 0.9;
+}
+
+.academicMediaLogos a:hover,
+.academicMediaLogos a:focus-visible {
+  opacity: 1;
+}
+
+.academicMediaLogos img {
+  display: block;
+  width: auto;
+}
+
+.academicLogoYahooNews {
+  height: 22px;
+}
+
+.academicLogoAol {
+  height: 18px;
 }
 
 .academicMediaFeature h3 {

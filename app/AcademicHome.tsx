@@ -264,11 +264,14 @@ export default function AcademicHome({
                 <p className="academicMeta">{mediaFeature.outlet}</p>
                 <h3><a href={mediaFeature.href}>{mediaFeature.title}</a></h3>
                 <p>{mediaFeature.text}</p>
-                <p className="academicMediaLinks">
-                  <a href={yahooVideoUrl}>Watch on Yahoo News</a>
-                  <span aria-hidden="true"> · </span>
-                  <a href={aolArticleUrl}>Read on AOL</a>
-                </p>
+                <div className="academicMediaLogos">
+                  <a href={yahooVideoUrl} aria-label="Watch on Yahoo News">
+                    <img className="academicLogoYahooNews" src="/logos/yahoo-news.svg" alt="Yahoo News" height={22} />
+                  </a>
+                  <a href={aolArticleUrl} aria-label="Read on AOL">
+                    <img className="academicLogoAol" src="/logos/aol.svg" alt="AOL" height={18} />
+                  </a>
+                </div>
               </div>
             </article>
             <div className="academicNewsList academicMediaList">
