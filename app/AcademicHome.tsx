@@ -61,7 +61,7 @@ const saariImpact = [
     href: "https://saariproject.web.illinois.edu/",
   },
   {
-    label: "Picked up by Yahoo News and AOL",
+    label: "On Yahoo News and AOL",
     href: yahooVideoUrl,
   },
   {
@@ -98,7 +98,7 @@ const mediaCoverage = [
 const recentNews = [
   {
     date: "Dec 2026",
-    title: "WCIA 3 News segment on the Saari proof picked up by Yahoo News and AOL",
+    title: "WCIA 3 News segment on the Saari proof also on Yahoo News and AOL",
     href: yahooVideoUrl,
   },
   {
@@ -264,11 +264,11 @@ export default function AcademicHome({
                 <p className="academicMeta">{mediaFeature.outlet}</p>
                 <h3><a href={mediaFeature.href}>{mediaFeature.title}</a></h3>
                 <p>{mediaFeature.text}</p>
-                <div className="academicSyndication">
-                  <span>Also picked up by</span>
-                  <a className="academicSyndicationLink" href={yahooVideoUrl}>Yahoo News <em>video</em></a>
-                  <a className="academicSyndicationLink" href={aolArticleUrl}>AOL <em>article</em></a>
-                </div>
+                <p className="academicMediaLinks">
+                  <a href={yahooVideoUrl}>Watch on Yahoo News</a>
+                  <span aria-hidden="true"> · </span>
+                  <a href={aolArticleUrl}>Read on AOL</a>
+                </p>
               </div>
             </article>
             <div className="academicNewsList academicMediaList">
