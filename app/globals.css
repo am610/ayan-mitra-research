@@ -2453,7 +2453,7 @@ footer {
   display: flex;
   flex-wrap: wrap;
   justify-content: center;
-  gap: 28px 48px;
+  gap: 32px 72px;
 }
 .academicPartnerGroup h3 {
   margin: 0 0 12px;
@@ -2477,7 +2477,7 @@ footer {
   display: block;
   height: 44px;
   width: auto;
-  max-width: 130px;
+  max-width: 150px;
   object-fit: contain;
   opacity: 0.92;
   transition: opacity 0.15s ease;

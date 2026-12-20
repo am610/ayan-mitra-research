@@ -51,13 +51,16 @@ const partnerGroups = [
       { name: "National Science Foundation", href: "https://www.nsf.gov/", logo: "/logos/nsf.svg" },
       { name: "U.S. Department of Energy", href: "https://www.energy.gov/", logo: "/logos/doe.svg" },
       { name: "Anthropic", href: "https://www.anthropic.com/", logo: "/logos/anthropic.svg" },
+      { name: "ACME, Astrophysics Centre for Multimessenger studies in Europe", href: "https://www.acme-astro.eu/", logo: "/logos/acme.png" },
     ],
   },
   {
     label: "Collaborations & observatories",
     partners: [
       { name: "Vera C. Rubin Observatory", href: "https://rubinobservatory.org/", logo: "/logos/rubin.png" },
+      { name: "SLAC National Accelerator Laboratory", href: "https://www.slac.stanford.edu/", logo: "/logos/slac.svg" },
       { name: "LSST Dark Energy Science Collaboration", href: "https://lsstdesc.org/", logo: "/logos/lsst-desc-logo.png" },
+      { name: "Euclid Consortium", href: "https://www.euclid-ec.org/", logo: "/logos/euclid-consortium.png" },
       { name: "NOIRLab", href: "https://noirlab.edu/", logo: "/logos/noirlab.svg" },
     ],
   },
@@ -80,6 +83,7 @@ const partnerGroups = [
     label: "France",
     partners: [
       { name: "Sorbonne Université", href: "https://www.sorbonne-universite.fr/en", logo: "/logos/sorbonne.svg" },
+      { name: "Institut d’Astrophysique de Paris", href: "https://www.iap.fr/", logo: "/logos/iap.png" },
       { name: "CNRS", href: "https://www.cnrs.fr/en", logo: "/logos/cnrs.svg" },
     ],
   },
@@ -94,7 +98,10 @@ const partnerGroups = [
     label: "India & Kazakhstan",
     partners: [
       { name: "IUCAA", href: "https://www.iucaa.in/", logo: "/logos/iucaa.svg" },
+      { name: "Indian Statistical Institute", href: "https://www.isical.ac.in/", logo: "/logos/isi.svg" },
+      { name: "University of Calcutta", href: "https://www.caluniv.ac.in/", logo: "/logos/calcutta.svg" },
       { name: "Nazarbayev University", href: "https://nu.edu.kz/", logo: "/logos/nazarbayev.svg" },
+      { name: "Kazakh-British Technical University", href: "https://kbtu.edu.kz/en/", logo: "/logos/kbtu.png" },
     ],
   },
 ];
