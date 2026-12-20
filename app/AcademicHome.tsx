@@ -44,6 +44,62 @@ const featuredProject = {
   imageAlt: "Four planar stellar trajectories through time alongside the NCSA / UIUC Saari four-body proof summary.",
 };
 
+const partnerGroups = [
+  {
+    label: "Funding & programs",
+    partners: [
+      { name: "National Science Foundation", href: "https://www.nsf.gov/", logo: "/logos/nsf.svg" },
+      { name: "U.S. Department of Energy", href: "https://www.energy.gov/", logo: "/logos/doe.svg" },
+      { name: "Anthropic", href: "https://www.anthropic.com/", logo: "/logos/anthropic.svg" },
+    ],
+  },
+  {
+    label: "Collaborations & observatories",
+    partners: [
+      { name: "Vera C. Rubin Observatory", href: "https://rubinobservatory.org/", logo: "/logos/rubin.png" },
+      { name: "LSST Dark Energy Science Collaboration", href: "https://lsstdesc.org/", logo: "/logos/lsst-desc-logo.png" },
+      { name: "NOIRLab", href: "https://noirlab.edu/", logo: "/logos/noirlab.svg" },
+    ],
+  },
+  {
+    label: "United States",
+    partners: [
+      { name: "NCSA, University of Illinois Urbana-Champaign", href: "https://www.ncsa.illinois.edu/", logo: "/logos/ncsa-logo.svg" },
+      { name: "Massachusetts Institute of Technology", href: "https://www.mit.edu/", logo: "/logos/mit.svg" },
+      { name: "Boston University", href: "https://www.bu.edu/", logo: "/logos/boston-university.svg" },
+    ],
+  },
+  {
+    label: "United Kingdom",
+    partners: [
+      { name: "University of Sussex", href: "https://www.sussex.ac.uk/", logo: "/logos/sussex.png" },
+      { name: "University of Cambridge", href: "https://www.cam.ac.uk/", logo: "/logos/cambridge.png" },
+    ],
+  },
+  {
+    label: "France",
+    partners: [
+      { name: "Sorbonne Université", href: "https://www.sorbonne-universite.fr/en", logo: "/logos/sorbonne.svg" },
+      { name: "CNRS", href: "https://www.cnrs.fr/en", logo: "/logos/cnrs.svg" },
+    ],
+  },
+  {
+    label: "Italy",
+    partners: [
+      { name: "INAF, Istituto Nazionale di Astrofisica", href: "https://www.inaf.it/en", logo: "/logos/inaf.png" },
+      { name: "Gran Sasso Science Institute", href: "https://www.gssi.it/", logo: "/logos/gssi.png" },
+    ],
+  },
+  {
+    label: "India & Kazakhstan",
+    partners: [
+      { name: "IUCAA", href: "https://www.iucaa.in/", logo: "/logos/iucaa.svg" },
+      { name: "Nazarbayev University", href: "https://nu.edu.kz/", logo: "/logos/nazarbayev.svg" },
+    ],
+  },
+];
+
+
 const yahooVideoUrl = "https://www.yahoo.com/news/videos/u-researchers-solve-56-old-020435731.html";
 const aolArticleUrl = "https://www.aol.com/articles/u-researchers-solve-56-old-020453000.html";
 
@@ -483,6 +539,28 @@ export default function AcademicHome({
           </section>
         </aside>
       </div>
+
+      <section className="academicPartners" aria-label="Affiliations, funding and collaborators">
+        <div className="academicPartnersInner">
+          <h2>Affiliations, funding &amp; collaborators</h2>
+          <div className="academicPartnerGroups">
+            {partnerGroups.map((group) => (
+              <div className="academicPartnerGroup" key={group.label}>
+                <h3>{group.label}</h3>
+                <ul>
+                  {group.partners.map((partner) => (
+                    <li key={partner.name}>
+                      <a href={partner.href} target="_blank" rel="noopener noreferrer" aria-label={partner.name} title={partner.name}>
+                        <img src={partner.logo} alt={partner.name} loading="lazy" />
+                      </a>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
 
       <footer className="academicFooter">
         <div className="academicFooterInner">
