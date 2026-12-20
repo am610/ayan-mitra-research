@@ -44,66 +44,31 @@ const featuredProject = {
   imageAlt: "Four planar stellar trajectories through time alongside the NCSA / UIUC Saari four-body proof summary.",
 };
 
-const partnerGroups = [
-  {
-    label: "Funding & programs",
-    partners: [
-      { name: "National Science Foundation", href: "https://www.nsf.gov/", logo: "/logos/nsf.svg" },
-      { name: "U.S. Department of Energy", href: "https://www.energy.gov/", logo: "/logos/doe.svg" },
-      { name: "Anthropic", href: "https://www.anthropic.com/", logo: "/logos/anthropic.svg" },
-      { name: "ACME, Astrophysics Centre for Multimessenger studies in Europe", href: "https://www.acme-astro.eu/", logo: "/logos/acme.png" },
-    ],
-  },
-  {
-    label: "Collaborations & observatories",
-    partners: [
-      { name: "Vera C. Rubin Observatory", href: "https://rubinobservatory.org/", logo: "/logos/rubin.png" },
-      { name: "SLAC National Accelerator Laboratory", href: "https://www.slac.stanford.edu/", logo: "/logos/slac.svg" },
-      { name: "LSST Dark Energy Science Collaboration", href: "https://lsstdesc.org/", logo: "/logos/lsst-desc-logo.png" },
-      { name: "Euclid Consortium", href: "https://www.euclid-ec.org/", logo: "/logos/euclid-consortium.png" },
-      { name: "NOIRLab", href: "https://noirlab.edu/", logo: "/logos/noirlab.svg" },
-    ],
-  },
-  {
-    label: "United States",
-    partners: [
-      { name: "NCSA, University of Illinois Urbana-Champaign", href: "https://www.ncsa.illinois.edu/", logo: "/logos/ncsa-logo.svg" },
-      { name: "Massachusetts Institute of Technology", href: "https://www.mit.edu/", logo: "/logos/mit.svg" },
-      { name: "Boston University", href: "https://www.bu.edu/", logo: "/logos/boston-university.svg" },
-    ],
-  },
-  {
-    label: "United Kingdom",
-    partners: [
-      { name: "University of Sussex", href: "https://www.sussex.ac.uk/", logo: "/logos/sussex.png" },
-      { name: "University of Cambridge", href: "https://www.cam.ac.uk/", logo: "/logos/cambridge.png" },
-    ],
-  },
-  {
-    label: "France",
-    partners: [
-      { name: "Sorbonne Université", href: "https://www.sorbonne-universite.fr/en", logo: "/logos/sorbonne.svg" },
-      { name: "Institut d’Astrophysique de Paris", href: "https://www.iap.fr/", logo: "/logos/iap.png" },
-      { name: "CNRS", href: "https://www.cnrs.fr/en", logo: "/logos/cnrs.svg" },
-    ],
-  },
-  {
-    label: "Italy",
-    partners: [
-      { name: "INAF, Istituto Nazionale di Astrofisica", href: "https://www.inaf.it/en", logo: "/logos/inaf.png" },
-      { name: "Gran Sasso Science Institute", href: "https://www.gssi.it/", logo: "/logos/gssi.png" },
-    ],
-  },
-  {
-    label: "India & Kazakhstan",
-    partners: [
-      { name: "IUCAA", href: "https://www.iucaa.in/", logo: "/logos/iucaa.svg" },
-      { name: "Indian Statistical Institute", href: "https://www.isical.ac.in/", logo: "/logos/isi.svg" },
-      { name: "University of Calcutta", href: "https://www.caluniv.ac.in/", logo: "/logos/calcutta.svg" },
-      { name: "Nazarbayev University", href: "https://nu.edu.kz/", logo: "/logos/nazarbayev.svg" },
-      { name: "Kazakh-British Technical University", href: "https://kbtu.edu.kz/en/", logo: "/logos/kbtu.png" },
-    ],
-  },
+const partnerLogos = [
+  { name: "NCSA, University of Illinois Urbana-Champaign", href: "https://www.ncsa.illinois.edu/", logo: "/logos/ncsa-logo.svg" },
+  { name: "National Science Foundation", href: "https://www.nsf.gov/", logo: "/logos/nsf.svg", large: true },
+  { name: "Vera C. Rubin Observatory", href: "https://rubinobservatory.org/", logo: "/logos/rubin.png" },
+  { name: "U.S. Department of Energy", href: "https://www.energy.gov/", logo: "/logos/doe.svg", large: true },
+  { name: "LSST Dark Energy Science Collaboration", href: "https://lsstdesc.org/", logo: "/logos/lsst-desc-logo.png", large: true },
+  { name: "SLAC National Accelerator Laboratory", href: "https://www.slac.stanford.edu/", logo: "/logos/slac.svg", large: true },
+  { name: "Euclid Consortium", href: "https://www.euclid-ec.org/", logo: "/logos/euclid-consortium.png" },
+  { name: "Anthropic", href: "https://www.anthropic.com/", logo: "/logos/anthropic.svg" },
+  { name: "NOIRLab", href: "https://noirlab.edu/", logo: "/logos/noirlab.svg", large: true },
+  { name: "ACME, Astrophysics Centre for Multimessenger studies in Europe", href: "https://www.acme-astro.eu/", logo: "/logos/acme.png" },
+  { name: "Massachusetts Institute of Technology", href: "https://www.mit.edu/", logo: "/logos/mit.svg" },
+  { name: "University of Cambridge", href: "https://www.cam.ac.uk/", logo: "/logos/cambridge.png" },
+  { name: "Sorbonne Université", href: "https://www.sorbonne-universite.fr/en", logo: "/logos/sorbonne.svg" },
+  { name: "Boston University", href: "https://www.bu.edu/", logo: "/logos/boston-university.svg" },
+  { name: "University of Sussex", href: "https://www.sussex.ac.uk/", logo: "/logos/sussex.png" },
+  { name: "CNRS", href: "https://www.cnrs.fr/en", logo: "/logos/cnrs.svg" },
+  { name: "Institut d’Astrophysique de Paris", href: "https://www.iap.fr/", logo: "/logos/iap.png" },
+  { name: "INAF, Istituto Nazionale di Astrofisica", href: "https://www.inaf.it/en", logo: "/logos/inaf.png" },
+  { name: "Gran Sasso Science Institute", href: "https://www.gssi.it/", logo: "/logos/gssi.png" },
+  { name: "IUCAA", href: "https://www.iucaa.in/", logo: "/logos/iucaa.svg" },
+  { name: "Indian Statistical Institute", href: "https://www.isical.ac.in/", logo: "/logos/isi.svg" },
+  { name: "University of Calcutta", href: "https://www.caluniv.ac.in/", logo: "/logos/calcutta.svg" },
+  { name: "Nazarbayev University", href: "https://nu.edu.kz/", logo: "/logos/nazarbayev.svg" },
+  { name: "Kazakh-British Technical University", href: "https://kbtu.edu.kz/en/", logo: "/logos/kbtu.png" },
 ];
 
 
@@ -528,7 +493,7 @@ export default function AcademicHome({
             </div>
             <div className="academicEducationEntry">
               <a className="academicInstitutionLogo academicLogoCalcutta" href="https://www.caluniv.ac.in/" aria-label="University of Calcutta official website">
-                <img src="https://www.caluniv.ac.in/assets/images/CU_LOGO-large-PNG.png" alt="University of Calcutta" />
+                <img src="/logos/calcutta-seal.svg" alt="University of Calcutta" />
               </a>
               <p>
                 <strong>2008 to 2011</strong><br />
@@ -550,22 +515,15 @@ export default function AcademicHome({
       <section className="academicPartners" aria-label="Affiliations, funding and collaborators">
         <div className="academicPartnersInner">
           <h2>Affiliations, funding &amp; collaborators</h2>
-          <div className="academicPartnerGroups">
-            {partnerGroups.map((group) => (
-              <div className="academicPartnerGroup" key={group.label}>
-                <h3>{group.label}</h3>
-                <ul>
-                  {group.partners.map((partner) => (
-                    <li key={partner.name}>
-                      <a href={partner.href} target="_blank" rel="noopener noreferrer" aria-label={partner.name} title={partner.name}>
-                        <img src={partner.logo} alt={partner.name} loading="lazy" />
-                      </a>
-                    </li>
-                  ))}
-                </ul>
-              </div>
+          <ul className="academicPartnerLogos">
+            {partnerLogos.map((partner) => (
+              <li key={partner.name}>
+                <a href={partner.href} target="_blank" rel="noopener noreferrer" aria-label={partner.name} title={partner.name}>
+                  <img src={partner.logo} alt={partner.name} loading="lazy" className={partner.large ? "isLarge" : undefined} />
+                </a>
+              </li>
             ))}
-          </div>
+          </ul>
         </div>
       </section>
 
