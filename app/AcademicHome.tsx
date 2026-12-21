@@ -57,6 +57,7 @@ const partnerLogos = [
   { name: "ACME, Astrophysics Centre for Multimessenger studies in Europe", href: "https://www.acme-astro.eu/", logo: "/logos/acme.png" },
   { name: "Massachusetts Institute of Technology", href: "https://www.mit.edu/", logo: "/logos/mit.svg" },
   { name: "University of Cambridge", href: "https://www.cam.ac.uk/", logo: "/logos/cambridge.png" },
+  { name: "University of Oxford", href: "https://www.ox.ac.uk/", logo: "/logos/oxford.svg" },
   { name: "Sorbonne Université", href: "https://www.sorbonne-universite.fr/en", logo: "/logos/sorbonne.svg" },
   { name: "Boston University", href: "https://www.bu.edu/", logo: "/logos/boston-university.svg" },
   { name: "University of Sussex", href: "https://www.sussex.ac.uk/", logo: "/logos/sussex.png" },
