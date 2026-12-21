@@ -63,13 +63,13 @@ const partnerLogos = [
   { name: "University of Sussex", href: "https://www.sussex.ac.uk/", logo: "/logos/sussex.png" },
   { name: "CNRS", href: "https://www.cnrs.fr/en", logo: "/logos/cnrs.svg" },
   { name: "Institut d’Astrophysique de Paris", href: "https://www.iap.fr/", logo: "/logos/iap.png" },
-  { name: "INAF, Istituto Nazionale di Astrofisica", href: "https://www.inaf.it/en", logo: "/logos/inaf.png" },
+  { name: "INAF, Istituto Nazionale di Astrofisica", href: "https://www.inaf.it/en", logo: "/logos/inaf.png", medium: true },
   { name: "Gran Sasso Science Institute", href: "https://www.gssi.it/", logo: "/logos/gssi.png" },
   { name: "IUCAA", href: "https://www.iucaa.in/", logo: "/logos/iucaa.svg" },
   { name: "Indian Statistical Institute", href: "https://www.isical.ac.in/", logo: "/logos/isi.svg" },
   { name: "University of Calcutta", href: "https://www.caluniv.ac.in/", logo: "/logos/calcutta.svg" },
-  { name: "Nazarbayev University", href: "https://nu.edu.kz/", logo: "/logos/nazarbayev.svg" },
-  { name: "Kazakh-British Technical University", href: "https://kbtu.edu.kz/en/", logo: "/logos/kbtu.png" },
+  { name: "Nazarbayev University", href: "https://nu.edu.kz/", logo: "/logos/nazarbayev.svg", small: true },
+  { name: "Kazakh-British Technical University", href: "https://kbtu.edu.kz/en/", logo: "/logos/kbtu.png", small: true },
 ];
 
 
@@ -520,7 +520,7 @@ export default function AcademicHome({
             {partnerLogos.map((partner) => (
               <li key={partner.name}>
                 <a href={partner.href} target="_blank" rel="noopener noreferrer" aria-label={partner.name} title={partner.name}>
-                  <img src={partner.logo} alt={partner.name} loading="lazy" className={partner.large ? "isLarge" : undefined} />
+                  <img src={partner.logo} alt={partner.name} loading="lazy" className={partner.large ? "isLarge" : partner.medium ? "isMedium" : partner.small ? "isSmall" : undefined} />
                 </a>
               </li>
             ))}
