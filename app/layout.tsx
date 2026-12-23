@@ -108,6 +108,9 @@ export default function RootLayout({
                     "https://github.com/am610/",
                     "https://www.linkedin.com/in/ayan-mitra-supernova/",
                     "https://orcid.org/0000-0002-9436-8871",
+                    "https://www.wikidata.org/wiki/Q56473948",
+                    "https://scholar.google.com/citations?user=kABhxpIAAAAJ",
+                    "https://ui.adsabs.harvard.edu/user/libraries/LiNzugQqT8O3JaIcS3XMeQ",
                   ],
                   knowsAbout: [
                     "Type Ia supernova cosmology",
